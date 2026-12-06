@@ -11152,7 +11152,7 @@
         "pochette": "pochettes/1267003.jpg",
         "prix": "13€",
         "comment": "",
-        "isNew": true
+        "isNew": false
     },
     "d93d42b98bb6435685725a1c7e82b7fa": {
         "id": "3421",
@@ -17178,7 +17178,7 @@
         "pochette": "pochettes/5388071.jpg",
         "prix": "21€",
         "comment": "",
-        "isNew": true
+        "isNew": false
     },
     "4c9f1198dc3ad52e308fbb2d92b89cd1": {
         "id": "690",
@@ -56301,7 +56301,7 @@
         "pochette": "pochettes/616121.jpg",
         "prix": "100€",
         "comment": "",
-        "isNew": true
+        "isNew": false
     },
     "d962945351b2d808f6c338b4799bce5a": {
         "id": "2294",
