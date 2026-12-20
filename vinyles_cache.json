@@ -80014,7 +80014,7 @@
         "pochette": "pochettes/1595320.jpg",
         "prix": "8€",
         "comment": "",
-        "isNew": true
+        "isNew": false
     },
     "b75f4f47417768633c66acf71729d0d1": {
         "id": "3481",
@@ -80267,7 +80267,7 @@
         "pochette": "pochettes/1354951.jpg",
         "prix": "4€",
         "comment": "",
-        "isNew": true
+        "isNew": false
     },
     "9535a36b5483c46b6e96e294ab82abeb": {
         "id": "3492",
@@ -81072,7 +81072,7 @@
         "pochette": "pochettes/1065618.jpg",
         "prix": "17€",
         "comment": "",
-        "isNew": true
+        "isNew": false
     },
     "a01c4111fd9422c3280a02036c1d99dc": {
         "id": "3527",
@@ -81095,7 +81095,7 @@
         "pochette": "pochettes/508030.jpg",
         "prix": "30€",
         "comment": "",
-        "isNew": true
+        "isNew": false
     },
     "2c86ca97d3e3427332a68d3334f3ec6b": {
         "id": "3528",
@@ -81118,6 +81118,6 @@
         "pochette": "pochettes/9082162.jpg",
         "prix": "9€",
         "comment": "",
-        "isNew": true
+        "isNew": false
     }
 }

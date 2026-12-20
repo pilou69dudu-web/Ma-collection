@@ -238,7 +238,6 @@ for index, row in df.iterrows():
         elif viny_data.get("durationB"):
             viny_data["durationB"] = formater_duree(viny_data["durationB"])
         
-        # ⚡ MISE À JOUR AUTOMATIQUE DU GENRE ET DU TYPE DEPUIS L'EXCEL DIRECTEMENT
         genre_vinyl = str(row.get(colonne_genre, '')).strip()
         if genre_vinyl in ['nan', '']: 
             genre_vinyl = "N/C"
@@ -929,10 +928,36 @@ html_mixtape = """<!DOCTYPE html>
         const genresAuto = """ + json_genres + """;
         
         let selectedGenres = new Set();
+
+        function formatDurationJS(val) {
+            if (!val) return "";
+            const s = String(val).trim();
+            if (!s || s.toLowerCase() === "nan") return "";
+            const m = s.match(/^0?(\\d+):(\\d{2}):00$/);
+            if (m) return `${parseInt(m[1], 10)}:${m[2]}`;
+            if (!s.includes("/")) {
+                const m2 = s.match(/^0?(\\d+):(\\d{2})$/);
+                if (m2) return `${parseInt(m2[1], 10)}:${m2[2]}`;
+            }
+            return s;
+        }
+
+        function nettoyerMixtapes(data) {
+            const propre = {};
+            if (!data || typeof data !== "object") return propre;
+            Object.keys(data).forEach(key => {
+                const liste = Array.isArray(data[key]) ? data[key] : [];
+                propre[key] = liste.map(track => ({
+                    ...track,
+                    duration: formatDurationJS(track.duration)
+                }));
+            });
+            return propre;
+        }
         
-        let mixtapes = JSON.parse(localStorage.getItem('user_mixtapes')) || {
+        let mixtapes = nettoyerMixtapes(JSON.parse(localStorage.getItem('user_mixtapes')) || {
             "Mixtape Disco 1": []
-        };
+        });
         let currentMixtapeKey = Object.keys(mixtapes)[0] || "Mixtape Disco 1";
         if (!mixtapes[currentMixtapeKey]) mixtapes[currentMixtapeKey] = [];
 
@@ -992,7 +1017,7 @@ html_mixtape = """<!DOCTYPE html>
             const isA = (face === 'A');
             const titre = isA ? item.titleA : item.titleB;
             const bpm = isA ? item.bpmA : item.bpmB;
-            const duree = isA ? item.durationA : item.durationB;
+            const duree = formatDurationJS(isA ? item.durationA : item.durationB);
 
             if (!titre) return alert("Morceau non disponible sur cette face.");
 
@@ -1062,20 +1087,23 @@ html_mixtape = """<!DOCTYPE html>
             const currentList = mixtapes[currentMixtapeKey] || [];
             
             const fsContainer = document.getElementById('fsMixtapeList');
-            fsContainer.innerHTML = currentList.map((track, idx) => `
-                <div class="fs-track-card" style="display: flex; align-items: center; gap: 12px;">
-                    <img class="fs-track-thumb" src="${track.pochette || 'pochettes/placeholder.png'}" alt="Cover">
-                    <div style="flex-grow:1; overflow:hidden;">
-                        <div style="font-size:14px; font-weight:bold; text-transform:uppercase;">${idx + 1}. ${track.artist} - ${track.title}</div>
-                        <div style="font-size:12px; color:var(--text-muted); margin-top:3px;">
-                            Face ${track.face} 
-                            ${track.duration ? '• ' + track.duration : ''} 
-                            ${track.bpm ? '• ' + track.bpm + ' BPM' : ''} 
-                            ${track.year ? '• ' + track.year : ''}
+            fsContainer.innerHTML = currentList.map((track, idx) => {
+                const dureePropre = formatDurationJS(track.duration);
+                return `
+                    <div class="fs-track-card" style="display: flex; align-items: center; gap: 12px;">
+                        <img class="fs-track-thumb" src="${track.pochette || 'pochettes/placeholder.png'}" alt="Cover">
+                        <div style="flex-grow:1; overflow:hidden;">
+                            <div style="font-size:14px; font-weight:bold; text-transform:uppercase;">${idx + 1}. ${track.artist} - ${track.title}</div>
+                            <div style="font-size:12px; color:var(--text-muted); margin-top:3px;">
+                                Face ${track.face} 
+                                ${dureePropre ? '• ' + dureePropre : ''} 
+                                ${track.bpm ? '• ' + track.bpm + ' BPM' : ''} 
+                                ${track.year ? '• ' + track.year : ''}
+                            </div>
                         </div>
                     </div>
-                </div>
-            `).join('');
+                `;
+            }).join('');
             
             modal.style.display = 'block';
         }
@@ -1085,7 +1113,8 @@ html_mixtape = """<!DOCTYPE html>
         }
 
         function exporterMixtapeActive() {
-            const dataStr = "data:text/json;charset=utf-8," + encodeURIComponent(JSON.stringify(mixtapes, null, 2));
+            const mixtapesExport = nettoyerMixtapes(mixtapes);
+            const dataStr = "data:text/json;charset=utf-8," + encodeURIComponent(JSON.stringify(mixtapesExport, null, 2));
             const downloadAnchor = document.createElement('a');
             downloadAnchor.setAttribute("href", dataStr);
             downloadAnchor.setAttribute("download", "mixtapes.json");
@@ -1099,18 +1128,29 @@ html_mixtape = """<!DOCTYPE html>
             const fileReader = new FileReader();
             fileReader.onload = function(e) {
                 try {
-                    const importedList = JSON.parse(e.target.result);
-                    if (Array.isArray(importedList)) {
+                    const importedData = JSON.parse(e.target.result);
+                    if (Array.isArray(importedData)) {
                         const nomPerso = prompt("Nom pour la mixtape importée :", "Imported Mixtape");
                         if (nomPerso) {
                             const fullKey = "Mixtape " + nomPerso;
-                            mixtapes[fullKey] = importedList;
+                            mixtapes[fullKey] = importedData.map(track => ({
+                                ...track,
+                                duration: formatDurationJS(track.duration)
+                            }));
                             currentMixtapeKey = fullKey;
                             sauvegarderMixtapes();
                             rafraichirSelecteur();
                             renderMixtapePanel();
                             alert("Mixtape importée avec succès !");
                         }
+                    } else if (importedData && typeof importedData === "object") {
+                        const nettoyees = nettoyerMixtapes(importedData);
+                        mixtapes = { ...mixtapes, ...nettoyees };
+                        currentMixtapeKey = Object.keys(nettoyees)[0] || currentMixtapeKey;
+                        sauvegarderMixtapes();
+                        rafraichirSelecteur();
+                        renderMixtapePanel();
+                        alert("Mixtapes importées avec succès !");
                     } else {
                         alert("Format de fichier non valide.");
                     }
@@ -1122,7 +1162,7 @@ html_mixtape = """<!DOCTYPE html>
         }
 
         function copierMixtapePressePapier() {
-            const textToCopy = JSON.stringify(mixtapes, null, 2);
+            const textToCopy = JSON.stringify(nettoyerMixtapes(mixtapes), null, 2);
             navigator.clipboard.writeText(textToCopy).then(() => {
                 alert("Toutes vos mixtapes ont été copiées dans le presse-papier !");
             }).catch(err => {
@@ -1243,11 +1283,12 @@ html_mixtape = """<!DOCTYPE html>
                 })
                 .then(data => {
                     if (data && Object.keys(data).length > 0) {
-                        const newDataStr = JSON.stringify(data);
+                        const nettoyees = nettoyerMixtapes(data);
+                        const newDataStr = JSON.stringify(nettoyees);
                         const oldDataStr = localStorage.getItem('user_mixtapes');
                         
                         if (oldDataStr !== newDataStr) {
-                            mixtapes = data;
+                            mixtapes = nettoyees;
                             localStorage.setItem('user_mixtapes', newDataStr);
                             location.reload();
                         }
