@@ -113,6 +113,25 @@ def recuperer_prix_haut(release_id):
         pass
     return None
 
+def formater_duree(val):
+    if val is None or pd.isna(val):
+        return ""
+    s = str(val).strip()
+    if not s or s.lower() == "nan":
+        return ""
+    if hasattr(val, "hour") and hasattr(val, "minute") and hasattr(val, "second"):
+        if val.hour == 0:
+            return f"{val.minute}:{val.second:02d}"
+        return f"{val.hour}:{val.minute:02d}"
+    m = re.fullmatch(r"0?(\d+):(\d{2}):00", s)
+    if m:
+        return f"{int(m.group(1))}:{m.group(2)}"
+    if "/" not in s:
+        m2 = re.fullmatch(r"0?(\d+):(\d{2})", s)
+        if m2:
+            return f"{int(m2.group(1))}:{m2.group(2)}"
+    return s
+
 # =====================================================================
 # TRAITEMENT DU FICHIER PRINCIPAL (MES VINYLES)
 # =====================================================================
@@ -133,6 +152,9 @@ colonne_titre_a = df.columns[9] if len(df.columns) > 9 else next((c for c in df.
 colonne_bpm_a   = df.columns[11] if len(df.columns) > 11 else next((c for c in df.columns if 'bpm a' in str(c).lower()), 'Bpm A')
 colonne_titre_b = df.columns[12] if len(df.columns) > 12 else next((c for c in df.columns if 'titre' in str(c).lower() and 'b' in str(c).lower()), 'Titre Face B')
 colonne_bpm_b   = df.columns[14] if len(df.columns) > 14 else next((c for c in df.columns if 'bpm b' in str(c).lower()), 'Bpm B')
+
+colonne_duree_a = next((c for c in df.columns if 'durée a' in str(c).lower() or 'duree a' in str(c).lower()), None)
+colonne_duree_b = next((c for c in df.columns if 'durée b' in str(c).lower() or 'duree b' in str(c).lower()), None)
 
 colonne_lien = next((c for c in df.columns if 'lien' in str(c).lower()), 'Lien')
 
@@ -189,6 +211,9 @@ for index, row in df.iterrows():
     bpm_b = str(row.get(colonne_bpm_b, '')).strip() if colonne_bpm_b in row else ""
     if bpm_b == 'nan': bpm_b = ""
 
+    duree_a = formater_duree(row.get(colonne_duree_a)) if colonne_duree_a and colonne_duree_a in row else ""
+    duree_b = formater_duree(row.get(colonne_duree_b)) if colonne_duree_b and colonne_duree_b in row else ""
+
     if not cache_existe:
         est_nouveaute = False
     else:
@@ -204,7 +229,16 @@ for index, row in df.iterrows():
         viny_data["titleB"] = titre_b or viny_data.get("titleB", "")
         viny_data["bpmA"] = bpm_a or viny_data.get("bpmA", "")
         viny_data["bpmB"] = bpm_b or viny_data.get("bpmB", "")
+        if duree_a:
+            viny_data["durationA"] = duree_a
+        elif viny_data.get("durationA"):
+            viny_data["durationA"] = formater_duree(viny_data["durationA"])
+        if duree_b:
+            viny_data["durationB"] = duree_b
+        elif viny_data.get("durationB"):
+            viny_data["durationB"] = formater_duree(viny_data["durationB"])
         
+        # ⚡ MISE À JOUR AUTOMATIQUE DU GENRE ET DU TYPE DEPUIS L'EXCEL DIRECTEMENT
         genre_vinyl = str(row.get(colonne_genre, '')).strip()
         if genre_vinyl in ['nan', '']: 
             genre_vinyl = "N/C"
@@ -262,10 +296,10 @@ for index, row in df.iterrows():
         "artist": artiste,
         "titleA": titre_a,
         "bpmA": bpm_a,
-        "durationA": str(row.get('Durée A', '')),
+        "durationA": duree_a,
         "titleB": titre_b,
         "bpmB": bpm_b,
-        "durationB": str(row.get('Durée B', '')),
+        "durationB": duree_b,
         "qte": quantite,
         "qte_vente": qte_vente,
         "a_vendre": est_a_vendre,
