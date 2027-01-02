@@ -47365,8 +47365,8 @@
         "artist": "MANHATTAN",
         "titleA": "Make A Change",
         "qte": 1,
-        "qte_vente": 0,
-        "a_vendre": false,
+        "qte_vente": 1,
+        "a_vendre": true,
         "durationA": "???",
         "bpmA": "Slow",
         "titleB": "Make A Change (Instrumental)",
@@ -47894,8 +47894,8 @@
         "artist": "MARSHA RAVEN",
         "titleA": "Catch Me (I'm Falling In Love)",
         "qte": 3,
-        "qte_vente": 0,
-        "a_vendre": false,
+        "qte_vente": 1,
+        "a_vendre": true,
         "durationA": "9:30",
         "bpmA": "128",
         "titleB": "Catch Me (I'm Falling In Love) (Instrumental)",
@@ -84798,7 +84798,7 @@
         "pochette": "pochettes/390140.jpg",
         "prix": "33€",
         "comment": "",
-        "isNew": true
+        "isNew": false
     },
     "5a2b5aa2e5b94f6588eb3ebd99e93c1f": {
         "id": "3689",
@@ -84821,7 +84821,7 @@
         "pochette": "pochettes/2044197.jpg",
         "prix": "24€",
         "comment": "",
-        "isNew": true
+        "isNew": false
     },
     "18592ab9c7a6b8cd9a5d1b0d3fac68e9": {
         "id": "3690",
@@ -84844,7 +84844,7 @@
         "pochette": "pochettes/245931.jpg",
         "prix": "100€",
         "comment": "",
-        "isNew": true
+        "isNew": false
     },
     "de1bb171478ba6dea441fd74ae447f13": {
         "id": "3691",
@@ -84867,7 +84867,7 @@
         "pochette": "pochettes/1346695.jpg",
         "prix": "14€",
         "comment": "",
-        "isNew": true
+        "isNew": false
     },
     "eb146aadda6719ab2b828a0187a5c5ac": {
         "id": "3692",
@@ -84883,14 +84883,14 @@
         "bpmB": "LP",
         "durationB": "",
         "qte": 1,
-        "qte_vente": 0,
-        "a_vendre": false,
+        "qte_vente": 1,
+        "a_vendre": true,
         "label": "Qwest Records",
         "url": "https://www.discogs.com/fr/release/8182490-James-Ingram-Its-Your-Night",
         "pochette": "pochettes/8182490.jpg",
         "prix": "9€",
         "comment": "",
-        "isNew": true
+        "isNew": false
     },
     "50283e29ea42927339bd3f9e26e5a905": {
         "id": "3693",
@@ -84906,14 +84906,14 @@
         "bpmB": "LP",
         "durationB": "",
         "qte": 1,
-        "qte_vente": 0,
-        "a_vendre": false,
+        "qte_vente": 1,
+        "a_vendre": true,
         "label": "Disques Dreyfus",
         "url": "https://www.discogs.com/fr/release/192660-Jean-Michel-Jarre-Zoolook",
         "pochette": "pochettes/192660.jpg",
         "prix": "35€",
         "comment": "",
-        "isNew": true
+        "isNew": false
     },
     "f41fab50ddbcd0887ddcee5883c7be67": {
         "id": "3694",
@@ -84929,14 +84929,14 @@
         "bpmB": "LP",
         "durationB": "",
         "qte": 1,
-        "qte_vente": 0,
-        "a_vendre": false,
+        "qte_vente": 1,
+        "a_vendre": true,
         "label": "nan",
         "url": "https://www.discogs.com/fr/release/5769704-Jimi-Hendrix-Curtis-Knight-Flashing-Volume-3",
         "pochette": "pochettes/5769704.jpg",
         "prix": "25€",
         "comment": "",
-        "isNew": true
+        "isNew": false
     },
     "f3d20e45f8a5703dda2c593ec0ee709f": {
         "id": "3695",
@@ -84952,14 +84952,14 @@
         "bpmB": "LP",
         "durationB": "",
         "qte": 1,
-        "qte_vente": 0,
-        "a_vendre": false,
+        "qte_vente": 1,
+        "a_vendre": true,
         "label": "ZE Records",
         "url": "https://www.discogs.com/fr/release/30633721-Kid-Creole-The-Coconuts-Tropical-Gangsters",
         "pochette": "pochettes/30633721.jpg",
         "prix": "8€",
         "comment": "",
-        "isNew": true
+        "isNew": false
     },
     "b143b67b7c39667be9c4ec2c9928d9ae": {
         "id": "3696",
@@ -84975,14 +84975,14 @@
         "bpmB": "LP",
         "durationB": "",
         "qte": 1,
-        "qte_vente": 0,
-        "a_vendre": false,
+        "qte_vente": 1,
+        "a_vendre": true,
         "label": "ZE Records",
         "url": "https://www.discogs.com/fr/release/2673874-Kid-Creole-And-The-Coconuts-Doppelganger",
         "pochette": "pochettes/2673874.jpg",
         "prix": "6€",
         "comment": "",
-        "isNew": true
+        "isNew": false
     },
     "1b3bd07453404589b2741a15ed66509d": {
         "id": "3697",
@@ -84998,14 +84998,14 @@
         "bpmB": "LP",
         "durationB": "",
         "qte": 1,
-        "qte_vente": 0,
-        "a_vendre": false,
+        "qte_vente": 1,
+        "a_vendre": true,
         "label": "De-Lite Records",
         "url": "https://www.discogs.com/fr/release/555310-Kool-The-Gang-Never-Cool-With-Kool-The-Gang",
         "pochette": "pochettes/555310.jpg",
         "prix": "30€",
         "comment": "",
-        "isNew": true
+        "isNew": false
     },
     "ea8cf7ccc3a6b568414e772abbca6d9e": {
         "id": "3698",
@@ -85021,14 +85021,14 @@
         "bpmB": "LP",
         "durationB": "",
         "qte": 1,
-        "qte_vente": 0,
-        "a_vendre": false,
+        "qte_vente": 1,
+        "a_vendre": true,
         "label": "Mercury",
         "url": "https://www.discogs.com/fr/release/19914574-Kurtis-Blow-Kurtis-Blow",
         "pochette": "pochettes/19914574.jpg",
         "prix": "15€",
         "comment": "",
-        "isNew": true
+        "isNew": false
     },
     "b1838dd0d3bda5fbeda003b45702ebbf": {
         "id": "3699",
@@ -85044,14 +85044,14 @@
         "bpmB": "LP",
         "durationB": "",
         "qte": 1,
-        "qte_vente": 0,
-        "a_vendre": false,
+        "qte_vente": 1,
+        "a_vendre": true,
         "label": "Mercury",
         "url": "https://www.discogs.com/fr/release/181959-Kurtis-Blow-Break-To-Rap",
         "pochette": "pochettes/181959.jpg",
         "prix": "30€",
         "comment": "",
-        "isNew": true
+        "isNew": false
     },
     "aaed99495bae5c8640aef45188bf8b3a": {
         "id": "3700",
@@ -85067,14 +85067,14 @@
         "bpmB": "LP",
         "durationB": "",
         "qte": 1,
-        "qte_vente": 0,
-        "a_vendre": false,
+        "qte_vente": 1,
+        "a_vendre": true,
         "label": "Mercury",
         "url": "https://www.discogs.com/fr/release/624389-Kurtis-Blow-Ego-Trip",
         "pochette": "pochettes/624389.jpg",
         "prix": "13€",
         "comment": "",
-        "isNew": true
+        "isNew": false
     },
     "fea688734ae49da64a0740429db3234b": {
         "id": "3701",
@@ -85090,14 +85090,14 @@
         "bpmB": "LP",
         "durationB": "",
         "qte": 1,
-        "qte_vente": 0,
-        "a_vendre": false,
+        "qte_vente": 1,
+        "a_vendre": true,
         "label": "WEA",
         "url": "https://www.discogs.com/fr/release/10290969-Matt-Bianco-Whose-Side-Are-You-On",
         "pochette": "pochettes/10290969.jpg",
         "prix": "10€",
         "comment": "",
-        "isNew": true
+        "isNew": false
     },
     "fecf2bbf3a26da0c8a245ee9f10d3b4b": {
         "id": "3702",
@@ -85113,14 +85113,14 @@
         "bpmB": "LP",
         "durationB": "",
         "qte": 1,
-        "qte_vente": 0,
-        "a_vendre": false,
+        "qte_vente": 1,
+        "a_vendre": true,
         "label": "Charisma",
         "url": "https://www.discogs.com/fr/release/2225311-Malcolm-McLaren-Fans",
         "pochette": "pochettes/2225311.jpg",
         "prix": "12€",
         "comment": "",
-        "isNew": true
+        "isNew": false
     },
     "a103172397be1241691779459180f5af": {
         "id": "3703",
@@ -85136,14 +85136,14 @@
         "bpmB": "LP",
         "durationB": "",
         "qte": 1,
-        "qte_vente": 0,
-        "a_vendre": false,
+        "qte_vente": 1,
+        "a_vendre": true,
         "label": "Atlantic",
         "url": "https://www.discogs.com/fr/release/2644593-Michel-Jonasz-Tristesse",
         "pochette": "pochettes/2644593.jpg",
         "prix": "25€",
         "comment": "",
-        "isNew": true
+        "isNew": false
     },
     "924e14e5e2571b69b1d61338509d62bd": {
         "id": "3704",
@@ -85159,14 +85159,14 @@
         "bpmB": "LP",
         "durationB": "",
         "qte": 1,
-        "qte_vente": 0,
-        "a_vendre": false,
+        "qte_vente": 1,
+        "a_vendre": true,
         "label": "Solar",
         "url": "https://www.discogs.com/fr/release/1454274-Midnight-Star-Greatest-Hits",
         "pochette": "pochettes/1454274.jpg",
         "prix": "10€",
         "comment": "",
-        "isNew": true
+        "isNew": false
     },
     "b0417d2045c8ae515399f38ccda1893b": {
         "id": "3705",
@@ -85182,14 +85182,14 @@
         "bpmB": "LP",
         "durationB": "",
         "qte": 1,
-        "qte_vente": 0,
-        "a_vendre": false,
+        "qte_vente": 1,
+        "a_vendre": true,
         "label": "Solar",
         "url": "https://www.discogs.com/fr/release/99183-Midnight-Star-Planetary-Invasion",
         "pochette": "pochettes/99183.jpg",
         "prix": "16€",
         "comment": "",
-        "isNew": true
+        "isNew": false
     },
     "0ddebb7e07c762b7ae2b008a9cd05784": {
         "id": "3706",
@@ -85205,14 +85205,14 @@
         "bpmB": "LP",
         "durationB": "",
         "qte": 1,
-        "qte_vente": 0,
-        "a_vendre": false,
+        "qte_vente": 1,
+        "a_vendre": true,
         "label": "Solar",
         "url": "https://www.discogs.com/fr/release/27565851-Midnight-Star-Headlines",
         "pochette": "pochettes/27565851.jpg",
         "prix": "5€",
         "comment": "",
-        "isNew": true
+        "isNew": false
     },
     "5f6a84128529525b00286df8470c105e": {
         "id": "3707",
@@ -85228,14 +85228,14 @@
         "bpmB": "LP",
         "durationB": "",
         "qte": 1,
-        "qte_vente": 0,
-        "a_vendre": false,
+        "qte_vente": 1,
+        "a_vendre": true,
         "label": "WEA",
         "url": "https://www.discogs.com/fr/release/1446113-Modern-Talking-In-The-Middle-Of-Nowhere-The-4th-Album",
         "pochette": "pochettes/1446113.jpg",
         "prix": "17€",
         "comment": "",
-        "isNew": true
+        "isNew": false
     },
     "a56075db99f4227ab20c6e9534d028d4": {
         "id": "3708",
@@ -85251,14 +85251,14 @@
         "bpmB": "LP",
         "durationB": "",
         "qte": 1,
-        "qte_vente": 0,
-        "a_vendre": false,
+        "qte_vente": 1,
+        "a_vendre": true,
         "label": "London Records",
         "url": "https://www.discogs.com/fr/release/10364309-New-Edition-Candy-Girl",
         "pochette": "pochettes/10364309.jpg",
         "prix": "10€",
         "comment": "",
-        "isNew": true
+        "isNew": false
     },
     "f707089c088297d5b006bb51b55af6a2": {
         "id": "3709",
@@ -85274,14 +85274,14 @@
         "bpmB": "LP",
         "durationB": "",
         "qte": 1,
-        "qte_vente": 0,
-        "a_vendre": false,
+        "qte_vente": 1,
+        "a_vendre": true,
         "label": "CBS",
         "url": "https://www.discogs.com/fr/release/451943-Nina-Hagen-Band-Unbehagen",
         "pochette": "pochettes/451943.jpg",
         "prix": "42€",
         "comment": "",
-        "isNew": true
+        "isNew": false
     },
     "7b92c9cc578b8fe6ae17fecb13da6329": {
         "id": "3710",
@@ -85297,14 +85297,14 @@
         "bpmB": "LP",
         "durationB": "",
         "qte": 1,
-        "qte_vente": 0,
-        "a_vendre": false,
+        "qte_vente": 1,
+        "a_vendre": true,
         "label": "CBS",
         "url": "https://www.discogs.com/fr/release/488424-Partenaire-Particulier-Jeux-Interdits",
         "pochette": "pochettes/488424.jpg",
         "prix": "35€",
         "comment": "",
-        "isNew": true
+        "isNew": false
     },
     "d5c77a3a59cf3d90eddf273ee897c78a": {
         "id": "3711",
@@ -85320,14 +85320,14 @@
         "bpmB": "LP",
         "durationB": "",
         "qte": 1,
-        "qte_vente": 0,
-        "a_vendre": false,
+        "qte_vente": 1,
+        "a_vendre": true,
         "label": "CBS",
         "url": "https://www.discogs.com/fr/release/413543-Philip-Bailey-Chinese-Wall",
         "pochette": "pochettes/413543.jpg",
         "prix": "19€",
         "comment": "",
-        "isNew": true
+        "isNew": false
     },
     "69a3b532db42831aecd652dfc5c8313b": {
         "id": "3712",
@@ -85343,14 +85343,14 @@
         "bpmB": "LP",
         "durationB": "",
         "qte": 1,
-        "qte_vente": 0,
-        "a_vendre": false,
+        "qte_vente": 1,
+        "a_vendre": true,
         "label": "Carrere",
         "url": "https://www.discogs.com/fr/release/512069-Pink-Project-Domino",
         "pochette": "pochettes/512069.jpg",
         "prix": "60€",
         "comment": "",
-        "isNew": true
+        "isNew": false
     },
     "375822413f6fc20c6aefa248c8c52c91": {
         "id": "3713",
@@ -85366,14 +85366,14 @@
         "bpmB": "LP",
         "durationB": "",
         "qte": 1,
-        "qte_vente": 0,
-        "a_vendre": false,
+        "qte_vente": 1,
+        "a_vendre": true,
         "label": "Carrere",
         "url": "https://www.discogs.com/fr/release/1724659-Pink-Project-Split",
         "pochette": "pochettes/1724659.jpg",
         "prix": "10€",
         "comment": "",
-        "isNew": true
+        "isNew": false
     },
     "e2569d5d8708f374dca3fbf0216b3658": {
         "id": "3714",
@@ -85389,14 +85389,14 @@
         "bpmB": "LP",
         "durationB": "",
         "qte": 1,
-        "qte_vente": 0,
-        "a_vendre": false,
+        "qte_vente": 1,
+        "a_vendre": true,
         "label": "Carrere",
         "url": "https://www.discogs.com/fr/release/224964-P-Lion-Springtime",
         "pochette": "pochettes/224964.jpg",
         "prix": "15€",
         "comment": "",
-        "isNew": true
+        "isNew": false
     },
     "8543682a8537cf1474c1f7a42f6cf671": {
         "id": "3715",
@@ -85412,14 +85412,14 @@
         "bpmB": "LP",
         "durationB": "",
         "qte": 1,
-        "qte_vente": 0,
-        "a_vendre": false,
+        "qte_vente": 1,
+        "a_vendre": true,
         "label": "Solar",
         "url": "https://www.discogs.com/fr/release/928443-Lakeside-Power",
         "pochette": "pochettes/928443.jpg",
         "prix": "4€",
         "comment": "",
-        "isNew": true
+        "isNew": false
     },
     "35c2a2fdebda447d85e8bf09b60f211b": {
         "id": "3716",
@@ -85435,14 +85435,14 @@
         "bpmB": "LP",
         "durationB": "",
         "qte": 1,
-        "qte_vente": 0,
-        "a_vendre": false,
+        "qte_vente": 1,
+        "a_vendre": true,
         "label": "Real Records",
         "url": "https://www.discogs.com/fr/release/382354-Pretenders-Pretenders",
         "pochette": "pochettes/382354.jpg",
         "prix": "22€",
         "comment": "",
-        "isNew": true
+        "isNew": false
     },
     "77e333052f41a4182c0c196fc4ae2860": {
         "id": "3717",
@@ -85458,14 +85458,14 @@
         "bpmB": "LP",
         "durationB": "",
         "qte": 1,
-        "qte_vente": 0,
-        "a_vendre": false,
+        "qte_vente": 1,
+        "a_vendre": true,
         "label": "Delphine",
         "url": "https://www.discogs.com/fr/release/5544197-Richard-Clayderman-Volume-2",
         "pochette": "pochettes/5544197.jpg",
         "prix": "4€",
         "comment": "",
-        "isNew": true
+        "isNew": false
     },
     "856f8821492e70dc739bdfb8ca55018b": {
         "id": "3718",
@@ -85481,14 +85481,14 @@
         "bpmB": "LP",
         "durationB": "",
         "qte": 1,
-        "qte_vente": 0,
-        "a_vendre": false,
+        "qte_vente": 1,
+        "a_vendre": true,
         "label": "Virgin",
         "url": "https://www.discogs.com/fr/release/2497551-The-Rock-Steady-Crew-Ready-For-Battle",
         "pochette": "pochettes/2497551.jpg",
         "prix": "22€",
         "comment": "",
-        "isNew": true
+        "isNew": false
     },
     "4329159d8cf0b2c1284de4489980ba64": {
         "id": "3719",
@@ -85504,14 +85504,14 @@
         "bpmB": "LP",
         "durationB": "",
         "qte": 1,
-        "qte_vente": 0,
-        "a_vendre": false,
+        "qte_vente": 1,
+        "a_vendre": true,
         "label": "Motown",
         "url": "https://www.discogs.com/fr/release/1565450-Rockwell-Captured",
         "pochette": "pochettes/1565450.jpg",
         "prix": "20€",
         "comment": "",
-        "isNew": true
+        "isNew": false
     },
     "061a203140862c4b74d1ba73cd6a6963": {
         "id": "3720",
@@ -85527,14 +85527,14 @@
         "bpmB": "LP",
         "durationB": "",
         "qte": 1,
-        "qte_vente": 0,
-        "a_vendre": false,
+        "qte_vente": 1,
+        "a_vendre": true,
         "label": "Flarenasch",
         "url": "https://www.discogs.com/fr/release/1482920-Scotch-Evolution",
         "pochette": "pochettes/1482920.jpg",
         "prix": "30€",
         "comment": "",
-        "isNew": true
+        "isNew": false
     },
     "f6b884c42622c859fe0f135b830690e3": {
         "id": "3721",
@@ -85550,14 +85550,14 @@
         "bpmB": "LP",
         "durationB": "",
         "qte": 1,
-        "qte_vente": 0,
-        "a_vendre": false,
+        "qte_vente": 1,
+        "a_vendre": true,
         "label": "Milan",
         "url": "https://www.discogs.com/fr/release/1441032-Skyy-Skyy-Line",
         "pochette": "pochettes/1441032.jpg",
         "prix": "18€",
         "comment": "",
-        "isNew": true
+        "isNew": false
     },
     "dc39ec152ffb89b65f418f07abec0ec3": {
         "id": "3722",
@@ -85573,14 +85573,14 @@
         "bpmB": "LP",
         "durationB": "",
         "qte": 1,
-        "qte_vente": 0,
-        "a_vendre": false,
+        "qte_vente": 1,
+        "a_vendre": true,
         "label": "Solar",
         "url": "https://www.discogs.com/fr/release/1591293-Shalamar-Heartbreak",
         "pochette": "pochettes/1591293.jpg",
         "prix": "10€",
         "comment": "",
-        "isNew": true
+        "isNew": false
     },
     "2097d1a8351b41a5944f06a64ac9302e": {
         "id": "3723",
@@ -85596,14 +85596,14 @@
         "bpmB": "LP",
         "durationB": "",
         "qte": 1,
-        "qte_vente": 0,
-        "a_vendre": false,
+        "qte_vente": 1,
+        "a_vendre": true,
         "label": "Salsoul Records",
         "url": "https://www.discogs.com/fr/release/14901982-Skyy-Skyway",
         "pochette": "pochettes/14901982.jpg",
         "prix": "20€",
         "comment": "",
-        "isNew": true
+        "isNew": false
     },
     "f1af2788502acf8d9da3a54bbd018a7e": {
         "id": "3724",
@@ -85619,14 +85619,14 @@
         "bpmB": "LP",
         "durationB": "",
         "qte": 1,
-        "qte_vente": 0,
-        "a_vendre": false,
+        "qte_vente": 1,
+        "a_vendre": true,
         "label": "Polydor",
         "url": "https://www.discogs.com/fr/release/1137058-Yello-Stella",
         "pochette": "pochettes/1137058.jpg",
         "prix": "14€",
         "comment": "",
-        "isNew": true
+        "isNew": false
     },
     "81f6a83cef1de58849faaf979b85a7a2": {
         "id": "3725",
@@ -85642,14 +85642,14 @@
         "bpmB": "LP",
         "durationB": "",
         "qte": 1,
-        "qte_vente": 0,
-        "a_vendre": false,
+        "qte_vente": 1,
+        "a_vendre": true,
         "label": "Motown",
         "url": "https://www.discogs.com/fr/release/649341-Stevie-Wonder-Hotter-Than-July",
         "pochette": "pochettes/649341.jpg",
         "prix": "15€",
         "comment": "",
-        "isNew": true
+        "isNew": false
     },
     "f63101c55cffe46b0fabd81c567f7c21": {
         "id": "3726",
@@ -85665,14 +85665,14 @@
         "bpmB": "LP",
         "durationB": "",
         "qte": 1,
-        "qte_vente": 0,
-        "a_vendre": false,
+        "qte_vente": 1,
+        "a_vendre": true,
         "label": "Sugar Hill Records",
         "url": "https://www.discogs.com/fr/release/789746-Sugarhill-Gang-Rappin-Down-Town",
         "pochette": "pochettes/789746.jpg",
         "prix": "30€",
         "comment": "",
-        "isNew": true
+        "isNew": false
     },
     "952e18ccad4bee1b47acfd0dc8898296": {
         "id": "3727",
@@ -85688,14 +85688,14 @@
         "bpmB": "LP",
         "durationB": "",
         "qte": 1,
-        "qte_vente": 0,
-        "a_vendre": false,
+        "qte_vente": 1,
+        "a_vendre": true,
         "label": "Sugar Hill Records",
         "url": "https://www.discogs.com/fr/release/1502408-Sugarhill-Gang-Livin-In-The-Fast-Lane",
         "pochette": "pochettes/1502408.jpg",
         "prix": "15€",
         "comment": "",
-        "isNew": true
+        "isNew": false
     },
     "6124631acfab843162c8d40b7f88494d": {
         "id": "3728",
@@ -85711,14 +85711,14 @@
         "bpmB": "LP",
         "durationB": "",
         "qte": 1,
-        "qte_vente": 0,
-        "a_vendre": false,
+        "qte_vente": 1,
+        "a_vendre": true,
         "label": "CBS",
         "url": "https://www.discogs.com/fr/release/7649172-Pink-Floyd-The-Wall",
         "pochette": "pochettes/7649172.jpg",
         "prix": "20€",
         "comment": "",
-        "isNew": true
+        "isNew": false
     },
     "c90d7158364864fb43f6b6d0bc3e7351": {
         "id": "3729",
@@ -85734,13 +85734,13 @@
         "bpmB": "LP",
         "durationB": "",
         "qte": 1,
-        "qte_vente": 0,
-        "a_vendre": false,
+        "qte_vente": 1,
+        "a_vendre": true,
         "label": "Not On Label",
         "url": "https://www.discogs.com/fr/release/35169952-Queen-The-Best-OfPlus-Inedits",
         "pochette": "pochettes/35169952.jpg",
         "prix": "28€",
         "comment": "",
-        "isNew": true
+        "isNew": false
     }
 }
